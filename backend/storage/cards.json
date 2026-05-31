@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1e207878-3f87-4576-8082-c50bfd5ffcda",
+    "text": "修改后的心情文字",
+    "createdAt": 1780198263267,
+    "originalPath": "/Users/kl/Documents/trae_projects1/bc1/backend/storage/originals/1e207878-3f87-4576-8082-c50bfd5ffcda.jpg",
+    "previewPath": "/Users/kl/Documents/trae_projects1/bc1/backend/storage/previews/1e207878-3f87-4576-8082-c50bfd5ffcda.png"
+  },
+  {
+    "id": "0ee16cc8-509a-422d-8044-fce77b5af32a",
+    "text": "测试心情",
+    "createdAt": 1780198242492,
+    "originalPath": "/Users/kl/Documents/trae_projects1/bc1/backend/storage/originals/0ee16cc8-509a-422d-8044-fce77b5af32a.jpg",
+    "previewPath": "/Users/kl/Documents/trae_projects1/bc1/backend/storage/previews/0ee16cc8-509a-422d-8044-fce77b5af32a.png"
+  },
+  {
+    "id": "98fa0449-93e1-4936-8784-8104a38935ee",
+    "text": "今天天气真好，适合出去走走",
+    "createdAt": 1780197336569,
+    "originalPath": "/Users/kl/Documents/trae_projects1/bc1/backend/storage/originals/98fa0449-93e1-4936-8784-8104a38935ee.jpg",
+    "previewPath": "/Users/kl/Documents/trae_projects1/bc1/backend/storage/previews/98fa0449-93e1-4936-8784-8104a38935ee.png"
+  }
+]
